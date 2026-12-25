@@ -16,6 +16,8 @@ The classic TLBB (Dragon Oath) in English, on your own PC. No pay to win, no int
 - **Start:** install Docker Desktop, unzip all three parts into one folder, run `Setup.exe`, press **Play**
 - **Log in with:** `test` / `test`, or make your own account in the launcher
 
+**IMPORTANT:** Playing together maybe doesn't work I have only tested it with myself and a vm please tell me if you try
+
 ## Game is balanced around solo play:
 - Damage numbers and scaling may not be accurate for team play, so its not entirely classic some classes are also buffed/nerfed
 - High tier gear can't be crafted as it requires lifeskill, rng and a lot of work for the player. Instead it is obtainable from monster drops and quests will also reward gear
@@ -23,8 +25,6 @@ The classic TLBB (Dragon Oath) in English, on your own PC. No pay to win, no int
 - Gems and gem materials are droppable from specific monsters (check Drop rates), some are also purchasable from NPC
 - Some quests are changed like Hidden Weapon and Artifact Weapon quests to be easier to obtain (Check documentation)
 - Fashion/Icon/Hair style change = Luo Yang "Hair" (246,130)
-
-**IMPORTANT:** Playing together maybe doesn't work I have only tested it with myself and a vm please tell me if you try
 
 **[Download the newest version](../../releases/latest)** | **[How to install](docs/install.md)**
 
