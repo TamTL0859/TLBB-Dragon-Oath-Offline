@@ -1,7 +1,6 @@
 # TLBB / Dragon Oath Offline
 
-[![Download the game](https://img.shields.io/badge/Download-V1.1.0-a3201b?style=for-the-badge)](../../releases/latest)
-
+[![Downloads](https://img.shields.io/github/downloads/TamTL0859/TLBB-Dragon-Oath-Offline/total?style=for-the-badge&color=a3201b)](../../releases/latest)
 Take all three parts. **[How to install](docs/install.md)**
 
 The classic TLBB (Dragon Oath) in English, on your own PC. No pay to win, no internet needed, solo or you can play with friends.
