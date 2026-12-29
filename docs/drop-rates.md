@@ -74,6 +74,7 @@ Bosses and elites, on top of the "Bosses" table:
 | Gem of the floor's level | 65 % + 25 % |
 | Gem combining charm | floors 1-5: 15 %, floors 6-9: 20 % |
 | Gem Carving Talisman level 3 | 3 % |
+| Ice shard for hidden weapons (floor bosses, not elites) | 40 % |
 
 The pet monsters on floors 5 and 8 use the Pet Island table instead.
 
@@ -95,6 +96,7 @@ Bosses and elites, on top of the "Bosses" table:
 | Gem of the floor's level | 60 % + 20 % |
 | Gem combining charm | floor 1: 10 %, floors 2-3: 25 %, floor 4: 40 % |
 | Gem Carving Talisman level 5 | 5 % |
+| Ice shard for hidden weapons (floor bosses, not elites) | 40 % |
 
 ## Pet Island and Pet Hill
 
