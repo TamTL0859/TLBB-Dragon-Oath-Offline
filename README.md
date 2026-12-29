@@ -1,6 +1,6 @@
 # TLBB / Dragon Oath Offline
 
-[![Download the game](https://badgen.net/github/assets-dl/TamTL0859/TLBB-Dragon-Oath-Offline/total?label=Download%20V1.1.0&color=a3201b)](../../releases/latest)
+[![Download the game](https://badgen.net/github/assets-dl/TamTL0859/TLBB-Dragon-Oath-Offline/total?label=Download%20V1.1.2&color=a3201b)](../../releases/latest)
 
 Take all three parts. **[How to install](docs/install.md)**
 
@@ -26,23 +26,17 @@ The classic TLBB (Dragon Oath) in English, on your own PC. No pay to win, no int
 - Some quests are changed like Hidden Weapon and Artifact Weapon quests to be easier to obtain (Check documentation)
 - Fashion/Icon/Hair style change = Luo Yang "Hair" (246,130)
 
-**[Download the newest version](../../releases/latest)** | **[How to install](docs/install.md)**
+## Newest version: V1.1.2 (29-12-2026)
 
-## Newest version: V1.1.0 (24-12-2026)
+- **Seven new dungeons:** Piao Miao Peak small and great, Kroraina Treasure Hunt, Swallow's Dock, Golden Lotus 1, 2 and 3
+- **New rewards:** titles for Mystic Talismans, level 76 / 86 / 96 gear for Mystic Vast Jades
+- **Stars and rarity** in the item window show how good an item is
+- **Rebel Bandits** on 24 maps, every 3 hours: the way into Thieves' Camp, also alone
+- **Dungeon bosses** use their special skills
+- **Base hit** of wrist guards and necklaces works, and white gear is as strong as its window says
+- **Exit portals** in the dungeons work
 
-- **41 new maps** for levels 18 to 110, and 68 more quests
-- **Divine weapon quests** every 10 levels, from level 40 to 90
-- **Team dungeons:** Water Prison, Song-Liao Border, Bamboo Forest, Wild Bandit Camp and nine class raids (**playable but not balanced and no special drops**)
-- **Chess** rebuilt: alone or as a team (**playable but not balanced and no special drops**)
-- **Host and Join:** play on a friend's server (trial version)
-- **Own accounts** with your own name and password
-- **Guilds** are kept, with ranks, titles and windows in English
-- **Every team member gets their own loot**, and more exp in a team
-- **Your character keeps attacking** after a skill, and jumping is a real leap
-- **More English:** map pictures, loading tips, titles, skill tooltips
-- **The game folder can be moved**, and updates find it by themselves
-
-[Everything new in V1.1.0](docs/version-1.1.0.md) | [Older versions](docs/older-versions.md)
+[Everything new in V1.1.2](docs/version-1.1.2.md) | [V1.1.1](docs/version-1.1.1.md) | [V1.1.0](docs/version-1.1.0.md) | [Older versions](docs/older-versions.md)
 
 ## Documentation
 
@@ -55,5 +49,8 @@ The classic TLBB (Dragon Oath) in English, on your own PC. No pay to win, no int
 | [Play with friends](docs/play-together.md) | Host, Join, team rules, guilds |
 | [Drop rates](docs/drop-rates.md) | What monsters, bosses and chests drop |
 | [Quest gear](docs/quest-gear.md) | Which quests give which equipment |
-| [Everything new in V1.1.0](docs/version-1.1.0.md) | Full list with balance changes |
+| [Star chances](docs/star-chances.md) | How many stars dropped equipment gets |
+| [Everything new in V1.1.2](docs/version-1.1.2.md) | Full list with balance changes |
+| [Everything new in V1.1.1](docs/version-1.1.1.md) | Better hidden weapons, Yan Tomb bosses, new pets |
+| [Everything new in V1.1.0](docs/version-1.1.0.md) | The 41 new maps, team dungeons, Host and Join |
 | [Older versions](docs/older-versions.md) | V1.0.1 to V1.0.7 |
