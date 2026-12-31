@@ -1,6 +1,6 @@
 # TLBB / Dragon Oath Offline
 
-[![Download the game](https://badgen.net/github/assets-dl/TamTL0859/TLBB-Dragon-Oath-Offline/total?label=Download%20V1.1.2&color=a3201b)](../../releases/latest)
+[![Download the game](https://badgen.net/github/assets-dl/TamTL0859/TLBB-Dragon-Oath-Offline/total?label=Download%20V1.1.3&color=a3201b)](../../releases/latest)
 
 Take all three parts. **[How to install](docs/install.md)**
 
