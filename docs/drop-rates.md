@@ -46,6 +46,14 @@ Field bosses and tomb bosses. "+" = another roll.
 | Level 1 gem | 1 % | 1 % |
 | Gem combining charm (level 1-3 gems) | 0.5 % | 0.5 % |
 
+## Song-Liao Border, Bamboo Forest, Wild Bandit Camp, Thieves' Camp
+
+Like the tables above, except (since V1.1.3):
+
+| Item | Bosses | Normal monsters |
+|---|---|---|
+| Level 1 gem | 35 % (instead of 1 %) | 1.5 % |
+
 ## Gold chests
 
 Each chest gives 5 rolls of the "Normal monsters" table, at the level of the map's highest normal monster. On top of that:
